@@ -1,0 +1,10 @@
+{
+ "openapi": "3.1.0",
+ "info": { "title": "VANTAGE API", "version": "1.0.0", "description": "Synthetic motorsport telemetry demo data." },
+ "paths": {
+  "/v1/telemetry": { "get": { "summary": "Speed/lateral-g/longitudinal-g at ?t=" } },
+  "/v1/log": { "get": { "summary": "Race log, filter by ?section=" } },
+  "/v1/log/{id}/notes": { "post": { "summary": "Add a note; requires Idempotency-Key" } },
+  "/v1/lap/live": { "get": { "summary": "WebSocket: replays one lap (query speed=1..60)" } }
+ }
+}

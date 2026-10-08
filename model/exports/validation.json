@@ -1,0 +1,24 @@
+{
+ "car.glb": {
+  "tris": 262,
+  "bytes": 19788,
+  "materials": [
+   "Carbon",
+   "RaceWhite",
+   "Rubber",
+   "SignalRed"
+  ],
+  "missing": [],
+  "orphans": []
+ },
+ "tire.glb": {
+  "tris": 128,
+  "bytes": 7628,
+  "materials": [
+   "RaceWhite",
+   "Rubber"
+  ],
+  "missing": [],
+  "orphans": []
+ }
+}
